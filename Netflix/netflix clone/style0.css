@@ -1,0 +1,316 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body {
+    background-color: black;
+    color: white;
+}
+.header{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,   0.7),rgba(0,0,0,0.7)), url(../IN-en-20251117-TRIFECTA-perspective_2fe4e381-977f-49fd-a7f4-1da0bcf09429_medium.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 10px 8%;
+    position: relative;
+
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+.logo{
+    width: 150px;
+    cursor: pointer;
+}
+nav button{
+    border: 0;
+    outline: 0;
+    background: #db0001;
+    color: #fff;
+    padding: 7px 20px;
+    font-size: 12px;
+    border-radius: 4px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.language{
+    display: inline-flex;
+    align-items: center;
+    background: transparent;
+    border: 1px solid #fff;
+    padding: 7px 10px;
+}
+.header-first{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin-top: 100px;
+}
+.header-first h1{
+    font-size: 60px;
+    line-height: 70px;
+    font-weight: 600;
+    max-width: 650px;
+
+}
+
+.header-first h3{
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.email-signup{
+    background: #fff;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    margin-top: 30px;
+    overflow: hidden;
+}
+.email-signup input{
+    flex: 1;
+    border: 0;
+    outline: 0;
+    margin-left: 20px;
+}
+.email-signup button{
+    background: #db0001;
+    border: 0;
+    outline: 0;
+    color: #fff;
+    padding: 16px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.netflix-back{
+    position: relative;
+    background-image: url(../WhatsApp\ Image\ 2025-11-25\ at\ 10.26.47_24aa28d6.jpg);
+    height: 400px;
+    width: 100%;
+    background-size: cover;
+    background-position: center;
+}
+.third{
+    background-image: url(../third.png);
+    width: 100%;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+}
+
+.faq {
+  padding: 50px 20px;
+  background: #111;
+}
+
+.faq details {
+  margin-bottom: 10px;
+  background: #222;
+  padding: 10px;
+  border-radius: 5px;
+}
+.para{
+    text-align: center;
+}
+.email-form {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.email-form input {
+  padding: 10px;
+  width: 300px;
+  border: none;
+}
+
+.email-form .btn-red {
+  background: #e50914;
+  padding: 10px 20px;
+}
+
+.netflix-footer {
+  background-color: #000;
+  color: #999;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-contact {
+  margin-bottom: 20px;
+}
+
+.footer-contact a {
+  color: #999;
+  text-decoration: underline;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #999;
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-lang {
+  background-color: transparent;
+  border: 1px solid #999;
+  color: #999;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.footer-region {
+  margin: 0;
+}
+
+/* ====== Responsive Design ====== */
+
+/* Tablet screens (≤ 1024px) */
+@media (max-width: 1024px) {
+  .header nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .header-first h1 {
+    font-size: 2rem;
+    text-align: center;
+  }
+
+  .header-first h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .email-signup {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .email-signup input {
+    width: 90%;
+    margin-bottom: 10px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Mobile screens (≤ 768px) */
+@media (max-width: 768px) {
+  .header nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo {
+    width: 120px;
+    margin-bottom: 10px;
+  }
+
+  .header-first {
+    padding: 20px;
+    text-align: center;
+  }
+
+  .header-first h1 {
+    font-size: 1.8rem;
+  }
+
+  .header-first h3 {
+    font-size: 1rem;
+  }
+
+  .email-signup {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .email-signup input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .faq {
+    padding: 20px;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-controls {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-region {
+    margin-top: 10px;
+  }
+}
+
+/*  small screens (≤ 480px) */
+@media (max-width: 480px) {
+  .header-first h1 {
+    font-size: 1.5rem;
+  }
+
+  .header-first h3 {
+    font-size: 0.9rem;
+  }
+
+  .footer-links a {
+    font-size: 0.85rem;
+  }
+
+  .footer-contact {
+    text-align: center;
+    font-size: 0.9rem;
+  }
+}
